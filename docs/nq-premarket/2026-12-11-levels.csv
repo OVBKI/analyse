@@ -1,0 +1,33 @@
+price,label,kind,weight
+27959.25,"Call Wall ≤35j",gex,2.5
+27792.75,"Haut semaine préc.",structure,3
+27120.0,"Haut semaine",structure,2
+27030.75,"PDH (haut J-1)",session,3
+26847.0,"Gamma Flip",gex,3
+26782.75,"Bas semaine préc.",structure,3
+26725.75,"Call Wall 0-7j",gex,3
+26634.5,"EM +1σ jour",vol,1.5
+26562.5,"VAH J-1",profil,2
+26421.25,"VWAP J-1",profil,1.5
+26343.5,"EM +½σ",vol,1
+26314.75,"Put Wall 0-7j",gex,3
+26314.75,"Aimant 0DTE",gex,2
+26198.75,"ONH",session,3.0
+26198.75,"Londres H",session,1.5
+26129.25,"Pré-US H",session,1.0
+26109.0,"Strike GEX majeur",gex,1.5
+26107.5,"POC J-1",profil,3
+26013.25,"Pré-US L",session,1.0
+26012.25,"Asie H",session,1.5
+26003.0,"PDC (clôture J-1)",session,2
+25968.5,"PDL (bas J-1)",session,3
+25967.5,"VAL J-1",profil,2
+25903.5,"Strike GEX majeur",gex,1.5
+25761.0,"EM −½σ",vol,1
+25724.75,"Asie L",session,1.5
+25638.25,"ONL",session,3.0
+25638.25,"Londres L",session,1.5
+25638.25,"Bas semaine",structure,2
+25492.25,"Strike GEX majeur",gex,1.5
+25470.0,"EM −1σ jour",vol,1.5
+25167.5,"Naked POC 25/11",profil,2.5
