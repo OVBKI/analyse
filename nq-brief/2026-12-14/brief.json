@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-12-14T09:09:10.135100-05:00",
+  "target": "2026-12-14",
+  "demo": false,
+  "session": {
+    "target": "2026-12-14",
+    "phase": "pre_open",
+    "spot": 26383.75,
+    "last_bar": "2026-12-14T08:55:00-05:00",
+    "prev_rth": {
+      "date": "2026-12-11",
+      "open": 26041.5,
+      "high": 26520.75,
+      "low": 25961.0,
+      "close": 26317.0,
+      "vwap": 26271.25,
+      "poc": 26447.5,
+      "vah": 26482.5,
+      "val": 26147.5,
+      "range": 559.75,
+      "poc_naked": false
+    },
+    "gap": 66.75,
+    "overnight": {
+      "ON": {
+        "high": 26560.0,
+        "low": 26247.25
+      },
+      "Asie": {
+        "high": 26537.0,
+        "low": 26329.25
+      },
+      "Londres": {
+        "high": 26560.0,
+        "low": 26247.25
+      },
+      "Pré-US": {
+        "high": 26415.5,
+        "low": 26296.0
+      }
+    },
+    "naked_pocs": []
+  },
+  "gex": {},
+  "em_vxn_pts": 515.5,
+  "calendar": [],
+  "quotes": {
+    "ES=F": {
+      "last": 7155.0,
+      "ref": 7067.5,
+      "chg_pct": 1.24,
+      "at": "2026-12-14T08:55:00-05:00"
+    },
+    "^VIX": {
+      "last": 23.34,
+      "ref": 23.62,
+      "chg_pct": -1.19,
+      "at": "2026-12-14T08:50:00-05:00"
+    },
+    "^VXN": {
+      "last": 31.02,
+      "ref": 30.97,
+      "chg_pct": 0.16,
+      "at": "2026-12-11T16:00:00-05:00"
+    },
+    "^TNX": {
+      "last": 4.88,
+      "ref": 4.88,
+      "chg_pct": -0.04,
+      "at": "2026-12-14T08:50:00-05:00"
+    },
+    "DX-Y.NYB": {
+      "last": 105.76,
+      "ref": 105.51,
+      "chg_pct": 0.24,
+      "at": "2026-12-14T08:55:00-05:00"
+    },
+    "CL=F": {
+      "last": 77.98,
+      "ref": 77.01,
+      "chg_pct": 1.26,
+      "at": "2026-12-14T08:55:00-05:00"
+    },
+    "GC=F": {
+      "last": 3731.8,
+      "ref": 3742.9,
+      "chg_pct": -0.3,
+      "at": "2026-12-14T08:55:00-05:00"
+    },
+    "BTC-USD": {
+      "last": 46922.07,
+      "ref": 46501.28,
+      "chg_pct": 0.9,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "NVDA": {
+      "last": 127.38,
+      "ref": 127.42,
+      "chg_pct": -0.03,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "MSFT": {
+      "last": 439.0,
+      "ref": 439.75,
+      "chg_pct": -0.17,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "AAPL": {
+      "last": 339.76,
+      "ref": 338.45,
+      "chg_pct": 0.39,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "AMZN": {
+      "last": 253.33,
+      "ref": 252.22,
+      "chg_pct": 0.44,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "META": {
+      "last": 684.6,
+      "ref": 687.5,
+      "chg_pct": -0.42,
+      "at": "2026-12-14T09:05:44-05:00"
+    },
+    "GOOGL": {
+      "last": 269.8,
+      "ref": 268.78,
+      "chg_pct": 0.38,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "AVGO": {
+      "last": 352.38,
+      "ref": 350.87,
+      "chg_pct": 0.43,
+      "at": "2026-12-14T09:05:00-05:00"
+    },
+    "TSLA": {
+      "last": 355.0,
+      "ref": 349.17,
+      "chg_pct": 1.67,
+      "at": "2026-12-14T09:05:00-05:00"
+    }
+  },
+  "quote_labels": {
+    "ES=F": "ES (S&P fut.)",
+    "^VIX": "VIX",
+    "^VXN": "VXN (vol Nasdaq)",
+    "^TNX": "US 10 ans (%)",
+    "DX-Y.NYB": "Dollar (DXY)",
+    "CL=F": "Pétrole WTI",
+    "GC=F": "Or",
+    "BTC-USD": "Bitcoin",
+    "NVDA": "NVDA",
+    "MSFT": "MSFT",
+    "AAPL": "AAPL",
+    "AMZN": "AMZN",
+    "META": "META",
+    "GOOGL": "GOOGL",
+    "AVGO": "AVGO",
+    "TSLA": "TSLA"
+  },
+  "levels": [
+    {
+      "price": 27120.0,
+      "label": "Haut semaine préc.",
+      "kind": "structure",
+      "weight": 3
+    },
+    {
+      "price": 26899.25,
+      "label": "EM +1σ jour",
+      "kind": "vol",
+      "weight": 1.5
+    },
+    {
+      "price": 26641.5,
+      "label": "EM +½σ",
+      "kind": "vol",
+      "weight": 1
+    },
+    {
+      "price": 26560.0,
+      "label": "ONH",
+      "kind": "session",
+      "weight": 3.0
+    },
+    {
+      "price": 26560.0,
+      "label": "Londres H",
+      "kind": "session",
+      "weight": 1.5
+    },
+    {
+      "price": 26537.0,
+      "label": "Asie H",
+      "kind": "session",
+      "weight": 1.5
+    },
+    {
+      "price": 26520.75,
+      "label": "PDH (haut J-1)",
+      "kind": "session",
+      "weight": 3
+    },
+    {
+      "price": 26482.5,
+      "label": "VAH J-1",
+      "kind": "profil",
+      "weight": 2
+    },
+    {
+      "price": 26447.5,
+      "label": "POC J-1",
+      "kind": "profil",
+      "weight": 3
+    },
+    {
+      "price": 26415.5,
+      "label": "Pré-US H",
+      "kind": "session",
+      "weight": 1.0
+    },
+    {
+      "price": 26329.25,
+      "label": "Asie L",
+      "kind": "session",
+      "weight": 1.5
+    },
+    {
+      "price": 26317.0,
+      "label": "PDC (clôture J-1)",
+      "kind": "session",
+      "weight": 2
+    },
+    {
+      "price": 26296.0,
+      "label": "Pré-US L",
+      "kind": "session",
+      "weight": 1.0
+    },
+    {
+      "price": 26271.25,
+      "label": "VWAP J-1",
+      "kind": "profil",
+      "weight": 1.5
+    },
+    {
+      "price": 26247.25,
+      "label": "ONL",
+      "kind": "session",
+      "weight": 3.0
+    },
+    {
+      "price": 26247.25,
+      "label": "Londres L",
+      "kind": "session",
+      "weight": 1.5
+    },
+    {
+      "price": 26147.5,
+      "label": "VAL J-1",
+      "kind": "profil",
+      "weight": 2
+    },
+    {
+      "price": 26126.0,
+      "label": "EM −½σ",
+      "kind": "vol",
+      "weight": 1
+    },
+    {
+      "price": 25961.0,
+      "label": "PDL (bas J-1)",
+      "kind": "session",
+      "weight": 3
+    },
+    {
+      "price": 25868.25,
+      "label": "EM −1σ jour",
+      "kind": "vol",
+      "weight": 1.5
+    },
+    {
+      "price": 25638.25,
+      "label": "Bas semaine préc.",
+      "kind": "structure",
+      "weight": 3
+    }
+  ],
+  "zones": {
+    "supports": [
+      {
+        "low": 26317.0,
+        "high": 26317.0,
+        "mid": 26317.0,
+        "score": 2,
+        "side": "support",
+        "distance": 66.75,
+        "labels": [
+          "PDC (clôture J-1)"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": true,
+        "stars": "★"
+      },
+      {
+        "low": 26247.25,
+        "high": 26247.25,
+        "mid": 26247.25,
+        "score": 4.5,
+        "side": "support",
+        "distance": 136.5,
+        "labels": [
+          "ONL",
+          "Londres L"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      },
+      {
+        "low": 26147.5,
+        "high": 26147.5,
+        "mid": 26147.5,
+        "score": 2,
+        "side": "support",
+        "distance": 236.25,
+        "labels": [
+          "VAL J-1"
+        ],
+        "kinds": [
+          "profil"
+        ],
+        "mvr": false,
+        "stars": "★"
+      }
+    ],
+    "resistances": [
+      {
+        "low": 26447.5,
+        "high": 26447.5,
+        "mid": 26447.5,
+        "score": 3,
+        "side": "resistance",
+        "distance": 63.75,
+        "labels": [
+          "POC J-1"
+        ],
+        "kinds": [
+          "profil"
+        ],
+        "mvr": true,
+        "stars": "★"
+      },
+      {
+        "low": 26482.5,
+        "high": 26482.5,
+        "mid": 26482.5,
+        "score": 2,
+        "side": "resistance",
+        "distance": 98.75,
+        "labels": [
+          "VAH J-1"
+        ],
+        "kinds": [
+          "profil"
+        ],
+        "mvr": true,
+        "stars": "★"
+      },
+      {
+        "low": 26520.75,
+        "high": 26520.75,
+        "mid": 26520.75,
+        "score": 3,
+        "side": "resistance",
+        "distance": 137.0,
+        "labels": [
+          "PDH (haut J-1)"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      },
+      {
+        "low": 26560.0,
+        "high": 26560.0,
+        "mid": 26560.0,
+        "score": 4.5,
+        "side": "resistance",
+        "distance": 176.25,
+        "labels": [
+          "ONH",
+          "Londres H"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      }
+    ],
+    "pivot": [],
+    "top": [
+      {
+        "low": 26247.25,
+        "high": 26247.25,
+        "mid": 26247.25,
+        "score": 4.5,
+        "side": "support",
+        "distance": 136.5,
+        "labels": [
+          "ONL",
+          "Londres L"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      },
+      {
+        "low": 26560.0,
+        "high": 26560.0,
+        "mid": 26560.0,
+        "score": 4.5,
+        "side": "resistance",
+        "distance": 176.25,
+        "labels": [
+          "ONH",
+          "Londres H"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      },
+      {
+        "low": 26447.5,
+        "high": 26447.5,
+        "mid": 26447.5,
+        "score": 3,
+        "side": "resistance",
+        "distance": 63.75,
+        "labels": [
+          "POC J-1"
+        ],
+        "kinds": [
+          "profil"
+        ],
+        "mvr": true,
+        "stars": "★"
+      },
+      {
+        "low": 26520.75,
+        "high": 26520.75,
+        "mid": 26520.75,
+        "score": 3,
+        "side": "resistance",
+        "distance": 137.0,
+        "labels": [
+          "PDH (haut J-1)"
+        ],
+        "kinds": [
+          "session"
+        ],
+        "mvr": false,
+        "stars": "★"
+      }
+    ]
+  },
+  "params": {
+    "tol": 12.0,
+    "bin": 5.0,
+    "mvr_min": 60.0,
+    "mvr_max": 120.0,
+    "max_dist": 350.0,
+    "min_score": 2.0,
+    "symbol": "NQ=F",
+    "etf": "QQQ"
+  },
+  "warnings": [
+    "GEX indisponible : Aucune échéance d'options QQQ dans les 35 jours"
+  ]
+}

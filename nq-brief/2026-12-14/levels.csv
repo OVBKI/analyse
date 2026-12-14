@@ -1,0 +1,22 @@
+price,label,kind,weight
+27120.0,"Haut semaine préc.",structure,3
+26899.25,"EM +1σ jour",vol,1.5
+26641.5,"EM +½σ",vol,1
+26560.0,"ONH",session,3.0
+26560.0,"Londres H",session,1.5
+26537.0,"Asie H",session,1.5
+26520.75,"PDH (haut J-1)",session,3
+26482.5,"VAH J-1",profil,2
+26447.5,"POC J-1",profil,3
+26415.5,"Pré-US H",session,1.0
+26329.25,"Asie L",session,1.5
+26317.0,"PDC (clôture J-1)",session,2
+26296.0,"Pré-US L",session,1.0
+26271.25,"VWAP J-1",profil,1.5
+26247.25,"ONL",session,3.0
+26247.25,"Londres L",session,1.5
+26147.5,"VAL J-1",profil,2
+26126.0,"EM −½σ",vol,1
+25961.0,"PDL (bas J-1)",session,3
+25868.25,"EM −1σ jour",vol,1.5
+25638.25,"Bas semaine préc.",structure,3
