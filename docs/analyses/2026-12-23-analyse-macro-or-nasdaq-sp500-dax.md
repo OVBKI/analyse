@@ -77,7 +77,7 @@
 | **ADP hebdomadaire (au 5/12)** | **+4 750 par semaine** | préc. 2 750 (révisé de 1 250) | [FXStreet](https://www.fxstreet.com/news/us-adp-employment-change-4-week-average-increases-to-4750k-202612221320) ; [ADP via StockTitan](https://www.stocktitan.net/news/ADP/adp-national-employment-report-preliminary-estimate-for-december-5-5es7y9p55eb1.html) |
 | Inscriptions hebdo. | 181 k (au 12/12) | **aujourd'hui, 14h30 : cons. ≈ 190 k** | Helious ; [FinanceCalendar](https://www.financecalendar.com/weekly-jobless-claims/) |
 
-**Lecture** : l'embauche privée se redresse à peine, loin des 26 000 par semaine de fin septembre. **Le plus bas historique des inscriptions (181 k) est à prendre avec prudence** : des cyberattaques ont touché les systèmes d'indemnisation d'au moins 17 États, et les chiffres de six États sont des estimations ([Mugglehead/Reuters](https://mugglehead.com/us-jobless-claims-181000-cyberattacks-december-2026/)). **Les ménages, eux, voient l'emploi se dégrader** (voir § 5).
+**Lecture** : l'embauche privée se redresse à peine, loin des 26 000 par semaine de fin septembre. **Le niveau très bas des inscriptions (181 k, plus bas depuis 1969) est à prendre avec prudence** : des cyberattaques ont touché les systèmes d'indemnisation d'au moins 17 États, et les chiffres de six États sont des estimations ([Mugglehead/Reuters](https://mugglehead.com/us-jobless-claims-181000-cyberattacks-december-2026/)). **Les ménages, eux, voient l'emploi se dégrader** (voir § 5).
 
 ## 4. Politique monétaire
 
