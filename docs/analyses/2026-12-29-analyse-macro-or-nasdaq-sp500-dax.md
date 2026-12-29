@@ -231,7 +231,7 @@ Sources : [Investing.com](https://au.investing.com/news/stock-market-news/spcase
 - **Niveau** : **26 454,58 (+0,57 %)** ; indication ≈ 26 496.
 - **Tendance** : **haussière et confirmée en clôture au-dessus de 26 420**. Six hausses d'affilée, RSI à 62, sans excès.
 - **Facteurs haussiers** : bonne tenue face à Cuba et à la loi puces ; défense et banques en tête ; euro faible ; pause probable de la BCE.
-- **Facteurs baissiers** : volumes très faibles ; automobile en repli ; Brent à 91 $ ; **trois jours et demi de fermeture face à plusieurs événements majeurs**.
+- **Facteurs baissiers** : volumes très faibles ; automobile en repli ; Brent à 91 $ ; **près de cinq jours de fermeture face à plusieurs événements majeurs**.
 - **Supports / résistances** ([Aktiencheck](https://aktiencheck.de/artikel/dax-chartanalyse-vier-offene-gaps-27000)) : supports **26 308** (bas de lundi), **26 069-26 116** (écart de cotation), **25 809-25 843**, **25 719** (MM50) ; résistances **26 599** (haut de l'écart de novembre), **26 772** (record en clôture), **27 001,67** (record absolu).
 - **Scénarios (1-4 semaines)** : **Range 26 070-26 600 (45 %)** ; **Extension vers 26 770-27 100 (35 %)** sur clôture au-dessus de 26 600 ; **Rechute vers 25 480-25 840 (20 %)** sur clôture sous 26 069 ou riposte chinoise.
 - **Risque / opportunité** : **écart d'ouverture le 4 janvier**, dans un sens ou dans l'autre ; opportunité sur repli vers 26 069-26 116 si la zone tient.
