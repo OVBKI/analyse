@@ -13,7 +13,7 @@
 - **S&P 500 — quatrième baisse d'affilée.** 439 titres en baisse contre 58 en hausse. L'indice gagne 6,1 % en 2026, sa plus faible année depuis 2022.
 - **Nasdaq 100 — support de 27 290 perdu de 26 points.** Creux à 27 028, puis rebond partiel. L'année 2026 finit à +8,0 %.
 - **Or — +1,4 % vers 3 575 $**, alors que les taux et le dollar montaient aussi. Un signe de demande de refuge ou de rachats de positions vendeuses, à confirmer.
-- **DAX — un retard à rattraper.** Xetra est fermée depuis mercredi 14h00. Depuis la veille au soir de cette clôture, le S&P 500 a perdu **1,7 %**.
+- **DAX — un retard à rattraper.** Xetra est fermée depuis mercredi 14h00. Le S&P 500 a perdu **1,7 %** sur les deux séances américaines ouvertes après cette fermeture.
 - **Iran — « rien d'imminent », selon Trump**, qui refuse toutefois de promettre un préavis. Téhéran se dit prêt à la guerre.
 - **Chine — deux lois américaines en vigueur aujourd'hui** : puces d'IA et interdiction des voitures chinoises. Pékin promet des représailles « en temps voulu ».
 
